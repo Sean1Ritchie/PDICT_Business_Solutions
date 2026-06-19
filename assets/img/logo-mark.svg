@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PDICT Business Solutions mark">
+  <defs>
+    <linearGradient id="pdictGold" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C8902B"/>
+      <stop offset="0.55" stop-color="#E8B84B"/>
+      <stop offset="1" stop-color="#F4D58A"/>
+    </linearGradient>
+  </defs>
+  <!-- Stem of the P -->
+  <rect x="12" y="10" width="7" height="44" rx="2" fill="url(#pdictGold)"/>
+  <!-- Bowl of the P, drawn as an open arc -->
+  <path d="M19 10 H34 a16 16 0 0 1 0 32 H19" fill="none" stroke="url(#pdictGold)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Ascending growth bars in the counter space -->
+  <rect x="40" y="40" width="5" height="8"  rx="1.5" fill="#E8B84B" opacity="0.55"/>
+  <rect x="47" y="34" width="5" height="14" rx="1.5" fill="#E8B84B" opacity="0.8"/>
+  <rect x="54" y="26" width="5" height="22" rx="1.5" fill="#F4D58A"/>
+</svg>
